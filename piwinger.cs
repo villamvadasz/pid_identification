@@ -9,7 +9,7 @@ namespace kyrk.parameter
     {
         public PID_Types piwingerCalculation(double Tf, double Th)
         {
-            PID_Types result = PID_Types.Controller_Type_P; ;
+            PID_Types result = PID_Types.Controller_Type_P;
             double ratio = piwingerCalculationG(Tf, Th);
             if (ratio >= 100.0)
             {

@@ -18,6 +18,10 @@ namespace kyrk.parameter
             this.Th = Th;
             this.T1 = T1;
         }
+        public void Print()
+        {
+            Console.Out.WriteLine("Ap="+this.Ap.ToString().Replace(',', '.')+" Th="+this.Th.ToString().Replace(',', '.')+"s Ti=" + this.T1.ToString().Replace(',', '.')+ "s");
+        }
         public void SaveCSV(string filename)
         {
             TextWriter tw = new StreamWriter(filename);

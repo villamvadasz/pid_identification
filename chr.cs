@@ -7,6 +7,7 @@ namespace kyrk.parameter
 {
     public class chr
     {
+        //Chien-Hrones-Reswick
         public PID_Parameters chr_calculate_step_PID(HPT1_Parameters hpt1_parameters, bool swing)
         {
             PID_Parameters result = new PID_Parameters(0.0f, 0.0f, 0.0f, 0.0f);

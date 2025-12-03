@@ -35,5 +35,9 @@ namespace kyrk.parameter
             this.SamplingTime = SamplingTime;
             this.SPWM_Period = SPWM_Period;
         }
+        public void Print()
+        {
+            Console.Out.WriteLine("Ap=" + this.Ap.ToString().Replace(',', '.') + " Ti=" + this.Ti.ToString().Replace(',', '.') + "s Td=" + this.Td.ToString().Replace(',', '.') + "s");
+        }
     }
 }
